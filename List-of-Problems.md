@@ -1,0 +1,36 @@
+# Problem List
+
+When I include a link to my solution code in the Wiki, it means that the code has been tested on the respective competition server, so it can be done better, maybe, nevertheless the solution is working and respects imposed time and space limits. Otherwise, the code could just be a temp file: I'm still thinking about it.
+
+### Leaders in Array
+### Kadane's Algorithm
+### Missing Number in Array
+### Trapping Rain Water
+### Sliding Window Maximum 
+### Next Larger Element
+### Towers 
+### Finding Team Member
+### Megacity
+### Find Pair 
+### Two Heaps
+### Inversion Count
+### Largest Even Number
+### Firing Employees 
+### Check for BST 
+### Preorder Traversal and BST
+### Maximum Path Sum
+### Ilya and Queries
+### Alice, Bob and Chocolate
+### Number of Ways
+### Little Girl and Maximum Sum
+### Update the Array
+### Pashmak and Parmida's Problem 
+### Nested Segments
+### Powerful Array
+### Tree and Queries
+### IsBipartite 
+### Learning Languages
+### Fox and Names
+### 0-1 Knapsack Problem
+### IWGBS - 0110SS
+### Woodcutters
