@@ -2,7 +2,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 
 ### Leaders in Array
 ### Kadane's Algorithm
-### Missing Number in Array
+### [Missing Number in Array](https://github.com/MicheleMiccinesi/Competitive-Programming/wiki/Missing-Number-in-Array)
 ### Trapping Rain Water
 ### Sliding Window Maximum 
 ### Next Larger Element
