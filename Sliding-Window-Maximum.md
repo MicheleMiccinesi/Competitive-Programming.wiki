@@ -5,4 +5,4 @@ While reading the array, we put back the element in a deque letting it pop back 
 **Time cost:** O(n)  
 **Space cost:** O(k)  
 Time cost is evident; let me prove space cost, in particular how long could the deque be at any moment?
-It is sufficient to note that from back to front the deque is increasing in keys but decreasing in array, because if e1.key>e2.key and e1.index>e2.index then e1 popped back e2 when we put it. So at any moment the deque cannot contain more than k elements, so the element that we (eventually) pop front can only be the element just exited from the window, not the preceding ones.
+It is sufficient to note that from back to front the deque is increasing in keys but decreasing in array index, because if _e1.key>e2.key_ and _e1.index>e2.index_ then _e1_ popped back _e2_ when we put it. So at any moment the deque cannot contain more than _k_ elements, and adding to that the element that we (eventually) pop front can only be the element just exited from the window, not the preceding ones.
