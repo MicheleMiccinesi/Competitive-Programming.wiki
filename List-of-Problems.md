@@ -1,6 +1,4 @@
-# Problem List
-
-When I include a link to my solution code in the Wiki, it means that the code has been tested on the respective competition server, so it can be done better, maybe, nevertheless the solution is working and respects imposed time and space limits. Otherwise, the code could just be a temp file: I'm still thinking about it.
+When I include a link to my solution code in the Wiki, it means that the code has been tested on the respective competition server, so I could do it better, maybe, nevertheless the solution is working and respects imposed time and space limits. Otherwise, the code is just be a temp file: I'm still thinking about it.
 
 ### Leaders in Array
 ### Kadane's Algorithm
