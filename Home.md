@@ -2,15 +2,15 @@
 When I include a link to my solution code in the Wiki, it means that the code has been tested on the respective competition server, so I could do it better, maybe, nevertheless the solution is working and respects imposed time and space limits. Otherwise, the code is just a temp file: I'm still thinking about it.
 
 ### Leaders in Array
-### Kadane's Algorithm
+### Kadane's Algorithm[Kadane]
 ### [Missing Number in Array](Missing-Number-in-Array)
-### Trapping Rain Water
+### [Trapping Rain Water][Trapping-Rain-Water]
 ### Sliding Window Maximum 
 ### Next Larger Element
 ### [Towers](Towers) 
-### Finding Team Member
+### [Finding Team Member][Finding-Team-Member]
 ### Megacity
-### Find Pair 
+### [Find Pair](Find-Pair) 
 ### Two Heaps
 ### Inversion Count
 ### Largest Even Number
