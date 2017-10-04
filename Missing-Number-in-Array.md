@@ -1,3 +1,4 @@
+### [My code](../blob/master/CMissingNumberArray.cpp)  
 ### [Problem description and testing server](http://practice.geeksforgeeks.org/problems/missing-number-in-array/0)
 ### Description of solution
 Since _^_ (_XOR_) is associative and commutative, the fact that _X^X = 0_ means that the inverse of _^_ is _^_ itself. So if we precalculate in a variable _x_ the result of _1^2^...^n_, where _x_ needs _[log n] + 1_ bits, then the missing number is given by _^_-ing _x_ successively with the given _n-1_ array elements. Not considering the precalculation, we have then, for each test case:  
@@ -18,6 +19,5 @@ _**10** (n%4 = 2): (1^..^n)=n+1_
 _**11** (n%4 = 3): (1^..^n)=0_  
   
 Is this analysis needed? Of course not, just take the first _4_ cases, then it is straightforward by induction, since while XORing increasing numbers, in every appropriate cycle of _4_, every bit except the first (littlest) _2_ do not change! And can be generalized to various XOR sums
-
-### My Code  
+  
 If you know techniques to write faster code let me know, please!
