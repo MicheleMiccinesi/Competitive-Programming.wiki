@@ -8,4 +8,7 @@ So we have: _n(2n-1)_ deletions; a sort of _n(2n-1)_ elements; for each delete c
 **Time cost:** O(n^3)  
 **Space cost:** O(n^2)  
 With list we have large constants.. With vectors we have more readings (or more deletions in O(n) time), that is at most _n^2(2n-1)-n(n-1)/2_, so the coefficient of _n^3_ is _2_ instead than _2/3_, so it's just a matter of constants if we don't change strategy.  
-So, let's change strategy, and see what happens:  
+So, let's change strategy, and see what happens: well, we'll obtain  
+**Time cost:* O(n^2 log n)  
+**Space cost:* O(n^2)  
+I didn't tell you how.. guess it! :)  It's very similar to merging _n_ sorted arrays
