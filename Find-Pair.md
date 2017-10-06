@@ -6,4 +6,7 @@ I implemented this on a fixed array of N elements (occupying 800KB), maybe with 
 **Time cost:** O(n log n) dominated by sorting the array  
 **Space cost:** Could be O(n), of course with array is O(N)  
 
-Technical point: how to force a variable to be put in Cache?
+I saw that more people than usual are looking at the code of this problem, shall I write down some more detail?  
+
+Technical point: how to force a variable to be put in Cache?  
+Answer: There's no way. And what I read is that heap and stack memory are equally probable to go on cache, just depends on the use. Is this true? Will a vector with fixed capacity size perform the same as an array?
