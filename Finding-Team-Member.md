@@ -11,4 +11,5 @@ With list we have large constants.. With vectors we have more readings (or more 
 So, let's change strategy, and see what happens: well, we'll obtain  
 **Time cost:** O(n^2 log n)  
 **Space cost:** O(n^2)  
-I didn't tell you how.. guess it! :)  It's very similar to merging _n_ sorted arrays
+I didn't tell you how.. guess it! :)  It's very similar to merging _n_ sorted arrays  
+And then the last, always O(n^2 log n), but faster than the merging of _n_ sorted arrays; instead than deleting, check them in a separate array of participants. Same time cost and space cost of the preceding method? Only in O()..
