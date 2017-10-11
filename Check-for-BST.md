@@ -6,5 +6,5 @@ Check recursively passing min and max of each subtree.
 **Space cost:** _O(h)_  
   
 Letting in_order print the "splatted" tree to a cyclic array of dimension 2 (so you'll check for a[0]>a[1] then a[1]>a[0] etc...) you can reduce the needed space to O(1). Of course instead than a pair of values you can just store the last seen value and then confront it with the next one ([code](../blob/master/CheckBST.cpp)). So  
-**Time cost:** _O(n)_
+**Time cost:** _O(n)_  
 **Space cost:** _O(1)_
