@@ -16,7 +16,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Largest Even Number](Largest-Even-Number)
 ### Firing Employees 
 ### [Check for BST](Check-for-BST) 
-### Preorder Traversal and BST
+### [Preorder Traversal and BST](Preorder-Traversal-and-BST)
 ### [Maximum Path Sum](Maximum-Path-Sum)
 ### Ilya and Queries
 ### Alice, Bob and Chocolate
