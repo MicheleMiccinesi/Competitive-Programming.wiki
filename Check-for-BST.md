@@ -4,8 +4,9 @@
 Check recursively passing min and max of each subtree.  
 **Time cost:** _O(n)_  
 **Space cost:** _O(h)_  
-  
-Letting in_order print the "splatted" tree to a cyclic array of dimension 2 (so you'll check for a[0]>a[1] then a[1]>a[0] etc...) you can reduce the needed space to O(1) - [code](../blob/master/CheckBSTca.cpp) with redundant structures. Of course instead than a pair of values you can just _store the last seen value_ and then confront it with the next one ([code](../blob/master/CheckBST.cpp)). So  
+
+#### Better solutions    
+Letting in_order print the "splatted" tree to a cyclic array of dimension 2 (so you'll check for a[0]>a[1] then a[1]>a[0] etc...) you can reduce the needed space to O(1) - [code](../blob/master/CheckBSTca.cpp) with redundant structures. Of course instead than a pair of values you can just _store the last seen value_ and then confront it with the next one (**[code](../blob/master/CheckBST.cpp)**). So  
 **Time cost:** _O(n)_  
 **Space cost:** _O(1)_  
   
