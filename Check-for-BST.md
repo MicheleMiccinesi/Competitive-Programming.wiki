@@ -9,7 +9,7 @@ Letting in_order print the "splatted" tree to a cyclic array of dimension 2 (so 
 **Time cost:** _O(n)_  
 **Space cost:** _O(1)_  
   
-So, considering also the problem on preorder for BST and the fact that postorder is equivalent to preorder with a mirrored array and definition of comparator <, we have the following space cost for the checks:  
+So, considering also the problem on [preorder for BST](Preorder-Traversal-and-BST) and the fact that postorder is equivalent to preorder with a mirrored array and definition of comparator <, we have the following space cost for the checks:  
 in_order needs O(1) space  
 pre_order needs O(h) space  
 post_order needs O(n) space.  
