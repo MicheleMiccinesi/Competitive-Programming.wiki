@@ -14,7 +14,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### Two Heaps
 ### [Inversion Count](Inversion-Count)
 ### [Largest Even Number](Largest-Even-Number)
-### Firing Employees 
+### [Firing Employees](Firing-Employees) 
 ### [Check for BST](Check-for-BST) 
 ### [Preorder Traversal and BST](Preorder-Traversal-and-BST)
 ### [Maximum Path Sum](Maximum-Path-Sum)
