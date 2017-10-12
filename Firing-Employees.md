@@ -2,7 +2,7 @@
 ### [Problem description and testing server](http://practice.geeksforgeeks.org/problems/firing-employees/0)
 ### Description of solution  
 Two subproblems:  
-1) Employees have a tree like hierarchy, with Alfred on top; but we don't need to put in memory the tree, it's sufficient to calculate recursively how many seniors each one has on top, and so this part is 
+1) Employees have a tree like hierarchy, with Alfred on top; but we don't need to put in memory the tree, it's sufficient to calculate recursively how many seniors each one has on top, and since we can't do this on the fly,for this part we have  
 **Time cost:** O(n)   
 **Space cost:** O(n)  
   
@@ -10,9 +10,10 @@ Two subproblems:
 **Time cost:** O(1)  
 **Space cost:** O(n)  
 Since we can't save the bool vector we could just save the _<18000_ ordered primes, we would have:  
-**Time cost:** O(log ( n ))  
+**Time cost:** O(log ( n ))  (**this is not true** because we can use the right interpolation search using the prime number theorem!... and with Riemann Hypothesis we would go further)  
 **Space cost:** O(n/log n)  
 Or we could use even less space for primality testing, so we can prepalculate what is needed meeting the restrictions on source code lenght: save the primes less than _sqrt(2*n)_, then for each number check _mod_ those primes:  
 **Time cost:** O(sqrt(n)/log n)  
 **Space cost:** O(sqrt(n)/log n)  
-The last one is the solution that I chose to send. The primes are generated with the other source code.
+The last one is the solution that I chose to send. The primes are generated with the other source code. Considering the overall complexity of primality testing for n numbers + the sieves to find the primes, we have for time cost   
+O(n)+O(n log log n) = O(n log log n)  **Vs**  O(n log n)  **Vs**  O(n^(3/2)/log n)  
