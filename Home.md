@@ -20,7 +20,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Maximum Path Sum](Maximum-Path-Sum)
 ### Ilya and Queries
 ### Alice, Bob and Chocolate
-### Number of Ways
+### [Number of Ways](Number-of-Ways)
 ### Little Girl and Maximum Sum
 ### Update the Array
 ### Pashmak and Parmida's Problem 
