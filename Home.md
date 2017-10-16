@@ -18,7 +18,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Check for BST](Check-for-BST) 
 ### [Preorder Traversal and BST](Preorder-Traversal-and-BST)
 ### [Maximum Path Sum](Maximum-Path-Sum)
-### Ilya and Queries
+### [Ilya and Queries](Ilya-and-Queries)
 ### Alice, Bob and Chocolate
 ### [Number of Ways](Number-of-Ways)
 ### Little Girl and Maximum Sum
