@@ -21,7 +21,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Ilya and Queries](Ilya-and-Queries)
 ### [Alice, Bob and Chocolate](Alice-Bob-and-Chocolate)
 ### [Number of Ways](Number-of-Ways)
-### Little Girl and Maximum Sum
+### [Little Girl and Maximum Sum](Little-Girl-and-Maximum-Sum)
 ### Update the Array
 ### Pashmak and Parmida's Problem 
 ### Nested Segments
