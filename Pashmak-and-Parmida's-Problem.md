@@ -1,0 +1,8 @@
+### [My code](../blob/master/PashmakParmida.cpp)  
+### [Problem description and testing server](http://codeforces.com/problemset/problem/459/D)
+### Description of solution  
+Stable sort elements so as to associate to each variable the number of times it has already appeared, both from right and from left. At this point we forget about the original values. Now sort again (not stable) the two vectors; at this point build progressively a BIT: at each step k the BIT should count in position _i_ the elements that are appearing for at most the _k_th time form right, so that for each element that is appearing for the _(k+1)_th time reading from right we sum the value associated to its position in BIT.
+Summing all these contributions, we are done.  
+My solution can be improved, because I used the usual BIT, while with a reversed BIT we could (in the best case) reduce of 50% the adding operations. I'll do it!   
+**Time cost:** O(n log n)  
+**Space cost:** O(n)  
