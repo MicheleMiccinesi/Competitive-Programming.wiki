@@ -6,3 +6,5 @@ Summing all these contributions, we are done.
 My solution can be improved, because I used the usual BIT, while with a reversed BIT we could (in the best case) reduce of 50% the adding operations. I'll do it!   
 **Time cost:** O(n log n)  
 **Space cost:** O(n)  
+
+Update: I tried to [reverse the array](../blob/master/PashmakParmidaRev.cpp), so that you just add a sigle entry, but I lost something about 10/20 ms in performace so...
