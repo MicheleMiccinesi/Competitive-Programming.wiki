@@ -23,7 +23,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Number of Ways](Number-of-Ways)
 ### [Little Girl and Maximum Sum](Little-Girl-and-Maximum-Sum)
 ### [Update the Array](Update-the-Array)
-### Pashmak and Parmida's Problem 
+### [Pashmak and Parmida's Problem](Pashmak-and-Parmida's-Problem) 
 ### [Nested Segments](Nested-Segments)
 ### Powerful Array
 ### Tree and Queries
