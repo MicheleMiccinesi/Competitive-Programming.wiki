@@ -26,7 +26,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Pashmak and Parmida's Problem](Pashmak-and-Parmida's-Problem) 
 ### [Nested Segments](Nested-Segments)
 ### Powerful Array
-### Tree and Queries
+### [Tree and Queries](Tree-and-Queries)
 ### IsBipartite 
 ### Learning Languages
 ### Fox and Names
