@@ -25,7 +25,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Update the Array](Update-the-Array)
 ### [Pashmak and Parmida's Problem](Pashmak-and-Parmida's-Problem) 
 ### [Nested Segments](Nested-Segments)
-### Powerful Array
+### [Powerful Array](Powerful-Array)
 ### [Tree and Queries](Tree-and-Queries)
 ### IsBipartite 
 ### Learning Languages
