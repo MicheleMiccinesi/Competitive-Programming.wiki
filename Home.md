@@ -6,12 +6,12 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Missing Number in Array](Missing-Number-in-Array)
 ### [Trapping Rain Water](Trapping-Rain-Water)
 ### [Sliding Window Maximum](Sliding-Window-Maximum) 
-### Next Larger Element
+### [Next Larger Element](Next-Larger-Element)
 ### [Towers](Towers) 
 ### [Finding Team Member](Finding-Team-Member)
-### Megacity
+### [Megacity](Megacity)
 ### [Find Pair](Find-Pair) 
-### Two Heaps
+### [Two Heaps](Two-Heaps)
 ### [Inversion Count](Inversion-Count)
 ### [Largest Even Number](Largest-Even-Number)
 ### [Firing Employees](Firing-Employees) 
