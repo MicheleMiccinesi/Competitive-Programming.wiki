@@ -29,7 +29,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Tree and Queries](Tree-and-Queries)
 ### Circular RMQ
 ### [X Total Shapes](X-Total-Shapes)
-### IsBipartite 
+### [IsBipartite](IsBipartite) 
 ### Learning Languages
 ### Fox and Names
 ### 0-1 Knapsack Problem
