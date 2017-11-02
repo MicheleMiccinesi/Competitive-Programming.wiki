@@ -28,7 +28,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Powerful Array](Powerful-Array)
 ### [Tree and Queries](Tree-and-Queries)
 ### Circular RMQ
-### [Total X Shapes](Total-X-Shapes)
+### [X Total Shapes](X-Total-Shapes)
 ### IsBipartite 
 ### Learning Languages
 ### Fox and Names
