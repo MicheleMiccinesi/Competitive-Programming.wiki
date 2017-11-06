@@ -28,10 +28,11 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Powerful Array](Powerful-Array)
 ### [Tree and Queries](Tree-and-Queries)
 ### Circular RMQ
+### [Snake and Ladder](Snake-and-Ladder)
 ### [X Total Shapes](X-Total-Shapes)
 ### [IsBipartite](IsBipartite) 
-### Learning Languages
 ### [Fox and Names](Fox-and-Names)
+### Learning Languages
 ### 0-1 Knapsack Problem
 ### IWGBS - 0110SS
 ### Woodcutters
