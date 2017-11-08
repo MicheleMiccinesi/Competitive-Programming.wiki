@@ -5,4 +5,4 @@ First thought: each language is a node, each employee is a node, create links be
 **Time cost:** O(E+V)  
 **Space cost:** O(E+V)  
 N.B. The solution where ios is synced with the stdio if twice faster... ?!   
-Because of the particular configuration it is more space efficient to use a matrix in almost all cases, let's see if it is also time efficient (in practice, not in theory):  
+Because of the particular configuration it is more space efficient to use a matrix in almost all cases ( [tested code](../blob/master/LearningLanguagesM.cpp) ).
