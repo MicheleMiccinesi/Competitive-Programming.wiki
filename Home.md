@@ -36,3 +36,9 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### 0-1 Knapsack Problem
 ### IWGBS - 0110SS
 ### Woodcutters
+
+# MyLib
+We all are busy... But the algorithms we implemented are worth an effort to implement a mini library. Also to learn a different programming style.  
+Yes . Maybe later...
+
+### [Integer](Integer)
