@@ -32,7 +32,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [X Total Shapes](X-Total-Shapes)
 ### [IsBipartite](IsBipartite) 
 ### [Fox and Names](Fox-and-Names)
-### Learning Languages
+### [Learning Languages](Learning-Languages)
 ### 0-1 Knapsack Problem
 ### IWGBS - 0110SS
 ### Woodcutters
