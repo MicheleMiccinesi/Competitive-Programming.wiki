@@ -38,7 +38,11 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### IWGBS - 0110SS
 ### Woodcutters
   
-  
+# Fun with Problems
+
+Problems inspired by classroom material.
+
+### TTDSP     
 
 # MyLib
 We all are busy... But the algorithms we implemented are worth the effort to be upgraded to mini library. Also to learn a different programming style.  
