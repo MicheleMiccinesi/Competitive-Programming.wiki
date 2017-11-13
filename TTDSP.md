@@ -1,4 +1,4 @@
-### [My code](../blob/master/TTDSP2.cpp)  
+### My code  
 ### Problem description
 Imagine a relief map; you wanna know how much water could be contained at most in a rectangular subset of the map. The multidimensional version is not a worthless abstraction: just think about fermions in a potential (in phase space or whatever). So the multidimensional problem is really important. So,  
 _first task_: given the tensor, efficiently calculate the "capacity"  
