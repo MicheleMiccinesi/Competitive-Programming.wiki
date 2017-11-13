@@ -6,6 +6,6 @@ _second task_: given random potential, what's the probability distribution of th
 ### Description of solution  
 _First task_:  
 When we solved the 1 dimensional subproblem, in the most efficient solution we started from the boundary of the array and proceeded filling with the minimum of the "moving boundary".  
-This wasn't clear to me when I solved the 1D problem; I understood this while struggling to efficiently solve the multidimensional version. I was happy.  
+This wasn't clear to me when I solved the 1D problem; I understood this while struggling to efficiently solve the multidimensional version.  
 **Time cost:** O(d^2 (2n)^d log n)  
 **Space cost:** O(n^d)  
