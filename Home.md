@@ -42,7 +42,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 
 Problems inspired by classroom material.
 
-### TTDSP     
+### [TTDSP](TTDSP)     
 
 # MyLib
 We all are busy... But the algorithms we implemented are worth the effort to be upgraded to mini library. Also to learn a different programming style.  
