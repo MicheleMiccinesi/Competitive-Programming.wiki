@@ -9,8 +9,8 @@ When we solved the 1 dimensional subproblem, in the most efficient solution we s
 This wasn't clear to me when I solved the 1D problem; I understood this while struggling to efficiently solve the multidimensional version.  
 **Time cost:** O(d^2 (2n)^d log n)  
 **Space cost:** O(n^d)  
-__Second task_:  
-1D is trivial, E~1/2.  
-2D is not trivial, we have a smooth increasing distribution toward the center, E~pi/8?  
+_Second task_:  
+1D is trivial, E -> 1/2.  
+2D is not trivial, we have a smooth increasing distribution toward the center, E something like pi/8?  
 3D seems completely different; should be related to the counting of different closed "surface" in 3D; E is less than 0.01  
 etc...computer: done. Now it's our business.
