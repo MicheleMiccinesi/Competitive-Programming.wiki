@@ -34,6 +34,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Fox and Names](Fox-and-Names)
 ### [Learning Languages](Learning-Languages)
 ### [Checkposts](Checkposts)
+### [Strange Food Chain](Strange-Food-Chain)
 ### 0-1 Knapsack Problem
 ### IWGBS - 0110SS
 ### Woodcutters
