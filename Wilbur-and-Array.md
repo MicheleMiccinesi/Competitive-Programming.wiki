@@ -8,3 +8,7 @@ Imagine the array as a bar-graph : [0,n] -> Z . Imagine we have to build it with
 ... In particular needed sticks are evaluated on the fly.  
 **Time cost:** O(n)   
 **Space cost:** O(1)
+
+_Greedy Analysis_  
+* Base: Start from the leftmost; we need a_0 moves to arrive to its value  
+* Induction: suppose the values on the left of i to be correctly set, while a_i is set to b; to arrive to a_i we need |a_i-b| moves, starting before or at i; the minimum damage is done with moves at i.  
