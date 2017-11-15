@@ -1,5 +1,5 @@
 ### [My code](../blob/master/AlternativeThinking.cpp)  
-### [Problem description and testing server](http://codeforces.com/problemset/problem/596/B)
+### [Problem description and testing server](http://codeforces.com/problemset/problem/603/A)
 ### Description of solution  
 * Suppose in a substring there are both 0's and 1's. Then the length of the LAS (Longest Alternating Subsequences) starting with 0 differ +-1 from the ones starting with 1. When we flip the values, we swap the lengths.  
 * If the substring begins with 1, the LAS is starting with 1, because we can append it before the beginning of any subsequence starting with 0. The same for the end of the substring.   
