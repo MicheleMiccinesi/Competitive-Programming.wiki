@@ -35,7 +35,14 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Learning Languages](Learning-Languages)
 ### [Checkposts](Checkposts)
 ### [Minimum Spanning Tree](Minimum-Spanning-Tree)
+### [Job Sequencing](Job-Sequencing)
+### [Fractional Knapsack Problem](Fractional-Knapsack-Problem)
+### [N Meetings in One Room](N-Meetings-in-One-Room)
 ### [Strange Food Chain](Strange-Food-Chain)
+### [Chat Room](Chat-Room)
+### [Magic Numbers](Magic-Numbers)
+### [Wilbur and Array](Wilbur-and-Array)
+### [Alternative Thinking](Alternative-Thinking)
 ### 0-1 Knapsack Problem
 ### IWGBS - 0110SS
 ### Woodcutters
