@@ -13,4 +13,5 @@ _Second task_:
 1D is trivial, E -> 1/2.  
 2D is not trivial, we have a smooth increasing distribution toward the center, E something like pi/8?  
 3D seems completely different; should be related to the counting of different closed "surface" in 3D; E is less than 0.01  
-etc...computer: done. Now it's our business.
+etc...computer: done. Now it's our business.  
+P.S. it could well be that properties of 3D version appear for larger dimensions of the tensor; std::priority_queue with container std::vector seems to go easily in SEGFAULT...  
