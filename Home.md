@@ -43,9 +43,11 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Magic Numbers](Magic-Numbers)
 ### [Wilbur and Array](Wilbur-and-Array)
 ### [Alternative Thinking](Alternative-Thinking)
+### [Lexycographically Maximum Subsequence](Lexycographically-Maximum-Subsequence)
+### [Woodcutters](Woodcutters)
+### [Queue](Queue)
 ### 0-1 Knapsack Problem
 ### IWGBS - 0110SS
-### Woodcutters
   
 # Fun with Problems
 
