@@ -12,6 +12,6 @@ This wasn't clear to me when I solved the 1D problem; I understood this while st
 _Second task_:  
 1D is trivial, E -> 1/2.  
 2D is not trivial, we have a smooth increasing distribution toward the center, E something like pi/8?  
-3D seems completely different; should be related to the counting of different closed "surface" in 3D; E is less than 0.01  
+3D seems completely different; should be related to the counting of different closed "surface" in 3D; E is about 0.00996  
 etc...computer: done. Now it's our business.  
 Here the DFS is implemented recursively (and in truth passing "level" is wasted stack space), so here is a version with dynamic allocation (it's a BFS) ([code](../blob/master/TTDSPbfs.cpp)), slower but necessary for long searches.
