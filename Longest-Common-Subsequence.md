@@ -6,8 +6,8 @@ Given two strings _a_ and _b_, consider as subproblems the prefixes _a[0.i]_ and
 * else LCS(a[0.i], b[0.j]) = max(LCS(a[0.i-1], b[0.j]) , LCS(a[0.i], b[0.j-1]) )    
 
 The first version is following closely this recursion; with a bottom-top approach we reduce extra-space.  
-**Time cost:** O(|a|*|b|)  
-**Space cost:** O(|a|*|b|) in top-bottom, O(min(|a|,|b|)+|a|+|b|+cost) in bottom-top approach   
+**Time cost:** O(|a||b|)  
+**Space cost:** O(|a||b|) in top-bottom, O(min(|a|,|b|)+|a|+|b|+cost) in bottom-top approach   
 
 
 **Variants**  
