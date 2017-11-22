@@ -46,8 +46,10 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Lexycographically Maximum Subsequence](Lexycographically-Maximum-Subsequence)
 ### [Woodcutters](Woodcutters)
 ### [Queue](Queue)
-### 0-1 Knapsack Problem
 ### IWGBS - 0110SS
+### [Longest Common Subsequence](Longest-Common-Subsequence)
+### 0-1 Knapsack Problem
+
   
 # Fun with Problems
 
