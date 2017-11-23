@@ -15,6 +15,5 @@ The first version is following closely this recursion; with a bottom-top approac
 for each "flood" of counting numbers in the table, look for a left-up corner, take the letter in it, and cross it   
 * Enumerate all the LCSs with repetitions ([code](../blob/master/LCSenurep.cpp)):  
 when two different subLCS with the same length meet together there is a right-down corner    
-* Enumerate all the LCSs without repetitions:  
-maybe I got it with a mix of DP and greedy, I mean: when choosing a letter in a "flood", it should be ONLY the first ONE (or whatever position, but only ONE)...  
+* Enumerate all the LCSs without repetitions   
 * LCS of n strings  
