@@ -51,7 +51,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### 0-1 Knapsack Problem
 ### Longest Increasing Subsequence
 ### [Minimum Number of Jumps](Minimum-Number-of-Jumps)
-### Edit Distance
+### [Edit Distance](Edit-Distance)
 
 
   
