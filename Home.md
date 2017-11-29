@@ -52,6 +52,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Longest Increasing Subsequence](Longest-Increasing-Subsequence)
 ### [Minimum Number of Jumps](Minimum-Number-of-Jumps)
 ### [Edit Distance](Edit-Distance)
+### [Coin Change](Coin-Change)
 
 
   
