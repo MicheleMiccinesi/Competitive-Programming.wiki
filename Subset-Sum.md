@@ -3,4 +3,5 @@
 ### Description of solution  
 Variation of knapsack, without counting.    
 **Time cost:** O(nS)  (**0.03s**)   
-**Space cost:** O(S) 
+**Space cost:** O(S)  
+Side note: std::vector<bool> could be _way_ better.
