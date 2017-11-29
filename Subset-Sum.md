@@ -3,4 +3,4 @@
 ### Description of solution  
 Variation of knapsack, without counting.    
 **Time cost:** O(nS)  (**0.03s**)   
-**Space cost:** O(nS) 
+**Space cost:** O(S) 
