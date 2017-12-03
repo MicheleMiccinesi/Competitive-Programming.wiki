@@ -53,7 +53,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Minimum Number of Jumps](Minimum-Number-of-Jumps)
 ### [Edit Distance](Edit-Distance)
 ### [Path in Matrix](Path-in-Matrix)
-### Minimum Cost Path
+### [Minimum Cost Path](Minimum-Cost-Path)
 ### [Longest Bitonic Subsequence](Longest-Bitonic-Subsequence)
 ### [Subset Sum](Subset-Sum)
 ### [Coin Change](Coin-Change)
