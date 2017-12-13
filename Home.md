@@ -62,6 +62,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Vertex Cover](Vertex-Cover)  
 ### [Misha & Forest](Misha-&-Forest)   
 ### [Longest Prefix Suffix](Longest-Prefix-Suffix)  
+### [Shift The String](Shift-The-String)  
 
   
 # Fun with Problems
@@ -74,4 +75,4 @@ Problems inspired by classroom material.
 We all are busy... But the algorithms we implemented are worth the effort to be upgraded to mini library. Also to learn a different programming style.  
 Yes . One day...  
 
-### [Integer](Integer)
+### [Integer](Integer)  N.B. There is a bug in the trimming process :)
