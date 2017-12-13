@@ -61,7 +61,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Longest Palindromic Subsequence](Longest-Palindromic-Subsequence)
 ### [Vertex Cover](Vertex-Cover)  
 ### [Misha & Forest](Misha-&-Forest)   
-
+### [Longest Prefix Suffix](Longest-Prefix-Suffix)  
 
   
 # Fun with Problems
