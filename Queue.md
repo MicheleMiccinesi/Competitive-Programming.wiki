@@ -1,8 +1,10 @@
-### [My code](../blob/master/QueueLinear.cpp)  
+### [My code](../blob/master/QueueLinear.cpp)  _general case_  
+### [My code](../bloc/master/QueueLinearStrict.cpp)  _strictly taller, non-unique heights_  
 ### [Problem description and testing server](http://codeforces.com/problemset/problem/141/C?locale=en)
 ### Description of solution  
 This is a nice linear solution, in time and space.  
-I hope the code to be self-explaining.  
+I hope the code to be self-explaining.
+There is an even easier solution starting from the front of the queue if we accept equal heights and we assume that taller is 'strict', using heights from 1 to the number of different numbers of taller persons registered.    
 **Time cost:** O(n)  
 **Space cost:** O(n)  
 
