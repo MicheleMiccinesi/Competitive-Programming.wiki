@@ -2,7 +2,7 @@
 ### [Problem description and testing server](http://codeforces.com/problemset/problem/141/C?locale=en)
 ### Description of solution  
 This is a nice linear solution, in time and space.  
-I hope the code to be self-explaining.
+I hope the code to be self-explaining.  
 **Time cost:** O(n)  
 **Space cost:** O(n)  
 
