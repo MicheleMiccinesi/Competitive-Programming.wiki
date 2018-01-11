@@ -1,5 +1,5 @@
 ### [My code](../blob/master/QueueLinear.cpp)  _general case_  
-### [My code](../bloc/master/QueueLinearStrict.cpp)  _strictly taller, non-unique heights_  
+### [My code](../blob/master/QueueLinearStrict.cpp)  _strictly taller, non-unique heights_  
 ### [Problem description and testing server](http://codeforces.com/problemset/problem/141/C?locale=en)
 ### Description of solution  
 This is a nice linear solution, in time and space.  
