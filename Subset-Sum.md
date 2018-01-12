@@ -4,4 +4,4 @@
 Variation of knapsack, without counting.    
 **Time cost:** O(nS)  (**0.03s**)   
 **Space cost:** O(S)  
-Side note: `std::vector<bool>` could be _way_ better.
+Side note: could `std::vector<bool>` be _way_ better? Wrong question. Check instead if `std::valarray<bool>` is optimized as it ought to be.
