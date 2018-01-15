@@ -27,7 +27,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Nested Segments](Nested-Segments)
 ### [Powerful Array](Powerful-Array)
 ### [Tree and Queries](Tree-and-Queries)
-### Circular RMQ
+### [Circular RMQ](Circular-RMQ)
 ### [Snake and Ladder](Snake-and-Ladder)
 ### [X Total Shapes](X-Total-Shapes)
 ### [IsBipartite](IsBipartite) 
