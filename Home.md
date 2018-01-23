@@ -68,6 +68,8 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### Binary Search Tree  
 ### [Fenwick Tree](Fenwick-Tree)  
 ### Segment Tree  
+### Trees  
+### Graphs  
 ### Dynamic Programming  
 
  
