@@ -65,9 +65,10 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Shift The String](Shift-The-String)  
 
 # Other Nice Exercices By Argument  
-### Fenwick Tree  
+### Binary Search Tree  
+### [Fenwick Tree](Fenwick-Tree)  
 ### Segment Tree  
-
+### Dynamic Programming  
 
  
 # Fun with Problems
