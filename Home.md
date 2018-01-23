@@ -6,7 +6,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 # Other Nice Exercises by Argument  
 **Basic Algorithms:** [Largest Number formed from Array](../blob/master/more/LargestNumberFormedFromArray.cpp), [Remove Extra One](../blob/master/more/RemoveExtraOne.cpp)  
 **Binary Search:** [Fair Workload](../blob/master/more/FairWorkload.cpp)  
-**Binary Search Tree:**  [Too Easy Problems](../blob/master/more/TooEasyProblems.cpp)  
+**Binary Search Tree:**  [Too Easy Problems](../blob/master/more/TooEasyProblems.cpp), [Max Sum Increasing Subsequence](../blob/master/more/MaxSumIncreasingSubsequence.cpp)    
 **Fenwick Tree:** [Floating Median](../blob/master/more/FloatingMedian.cpp), [Buses](../blob/master/more/Buses.cpp), Misha & Permutation Summation, [Ada and Bee Hives](../blob/master/more/AdaBeeHives.cpp)  
 **Segment Tree:** [Sereja and Brackets](../blob/master/more/SerejaBrackets.cpp)   
 **Heap:** [Deadly Swimming Pool](TTDSP), [Fishes](../blob/master/more/Fishes.cpp), [Box Hedge](../blob/master/more/BoxHedge.cpp)     
