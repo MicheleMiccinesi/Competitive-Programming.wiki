@@ -8,11 +8,11 @@ Lapo, maybe **canaio** on _codeforces_, **lapotolo** on _github_
 me, **mihele** on _codeforces_ &tc...
 
 
-Here in Pisa we have also an experienced team from SNS, which is being trained by Giovanni Paolini for the next ACM-ICPC; on codeforces they are:  
- **dario2994**  
- **delfad0r**   
- **fram**  
+Here in Pisa we have also an experienced team from SNS, which is being trained by Giovanni Paolini for the next ACM-ICPC; in particular:  
+Federico Glaudo, **dario2994** on _codeforces_   
+ **delfad0r** on _codeforces_    
+ **fram** on _codeforces_  
 all of them participated in past IOI and are coders from years... 
-So I conjecture our teams will never merge :|  
+So I conjecture our teams not merge ... soon :|  
  
 
