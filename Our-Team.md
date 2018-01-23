@@ -1,0 +1,18 @@
+We are beginner and still don't have a team; however I suppose we are ( excluding the persons with whom I didn't talk or whom I didn't find ):    
+  
+Andrea Bisbani, **bisbarello** on _codeforces_  
+Tommaso Costanzo, **costom** on _codeforces_, **t-costa** on _github_   
+Yagublu Aytan, **Ayteny_z** on _codeforces_, **Yaqublu** on _github_  
+Michele Agostini, **agomik** on _codeforces_,  
+Lapo, maybe **canaio** on _codeforces_, **lapotolo** on _github_  
+me, **mihele** on _codeforces_ &tc...
+
+
+Here in Pisa we have also an experienced team from SNS, which is being trained by Giovanni Paolini for the next ACM-ICPC; on codeforces they are:  
+ **dario2994**  
+ **delfad0r**   
+ **fram**  
+all of them participated in past IOI and are coders from years... 
+So I conjecture our teams will never merge :|  
+ 
+
