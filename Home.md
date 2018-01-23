@@ -64,7 +64,12 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 ### [Longest Prefix Suffix](Longest-Prefix-Suffix)  
 ### [Shift The String](Shift-The-String)  
 
-  
+# Other Nice Exercices By Argument  
+### Fenwick Tree  
+### Segment Tree  
+
+
+ 
 # Fun with Problems
 
 Problems inspired by classroom material.
@@ -72,7 +77,9 @@ Problems inspired by classroom material.
 ### [TTDSP](TTDSP)     
 
 # MyLib
-We all are busy... But the algorithms we implemented are worth the effort to be upgraded to mini library. Also to learn a different programming style.  
-Yes . One day...  
+Sketch of libraries coming out from the training  
 
+### [Sliding Windows](Sliding-Windows)
+### [Heap](Heap)  
+### Balanced BSTs  
 ### [Integer](Integer)  N.B. There is a bug in the trimming process :)
