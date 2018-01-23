@@ -1,0 +1,2 @@
+[My Code](../blob/master/other/HEAP.cpp)  
+I had never seen a heap, but I used priority queues with pleasure, so I seated down and thought about this elementary but lovely data structure with linear time preprocessing ( if building from a vector ).
