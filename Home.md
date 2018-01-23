@@ -8,10 +8,10 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 **Binary Search:** [Fair Workload](../blob/master/more/FairWorkload.cpp)  
 **Binary Search Tree:**  [Too Easy Problems](../blob/master/more/TooEasyProblems.cpp)  
 **Fenwick Tree:** [Floating Median](../blob/master/more/FloatingMedian.cpp), [Buses](../blob/master/more/Buses.cpp), Misha & Permutation Summation, [Ada and Bee Hives](../blob/master/more/AdaBeeHives.cpp)  
-**Segment Tree:**  
+**Segment Tree:** [Sereja and Brackets](../blob/master/more/SerejaBrackets.cpp)   
 **Heap:** [Deadly Swimming Pool](TTDSP), [Fishes](../blob/master/more/Fishes.cpp), [Box Hedge](../blob/master/more/BoxHedge.cpp)     
 **Trees:**    
-**Graphs:** [Jamie and Interesting Graph](../blob/master/more/JamieInterestingGraph.cpp)    
+**Graphs:** [Jamie and Interesting Graph](../blob/master/more/JamieInterestingGraph.cpp), [Coprocessor](../blob/master/more/Coprocessor.cpp)      
 **Backtracking:** [Generate Partitions](../blob/master/more/GeneratePartitions.cpp)  
 **Greedy:** [Bad Neighbors](../blob/master/more/BadNeighbors.cpp), [Little Girl and Maximum XOR](../blob/master/more/LittleGirlMaxXOR.cpp), [Homework](../blob/master/more/Homework.cpp), [Party Lemonade](../blob/master/more/PartyLemonade.cpp), [Alarm Clock](../blob/master/more/AlarmClock.cpp), [Boxes Packing](../blob/master/more/BoxesPacking.cpp), [Mice](../blob/master/more/Mice.cpp), [Jamie and Binary Sequence](../blob/master/more/JamieBinarySequence.cpp)    
 **Dynamic Programming:** [Python Indentation](../blob/master/more/PythonIndentation.cpp), [Flower Garden](../blob/master/more/FlowerGarden_n2.cpp)  
