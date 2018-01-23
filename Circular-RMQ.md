@@ -7,4 +7,5 @@ As we were asked.. this is the first implementation of lazy segment tree that ca
 
 ***
 
-During the written exam I understood that with a bit by bit implementation the circularity can be achieved simply by correcting the variance in the most important bit (however I've still to think about laziness in such settings) as you go out of the tree, even if this is not faster probably, but nice; a consequence of this is that we don't need to slice the vector to build the segment tree vector... even nicer. Now I love segment trees. 👍 
+During the exam I realized that playing with bit it is easy to realize circularity...  👍  
+there are also downsides to the approach: what about persistence? 
