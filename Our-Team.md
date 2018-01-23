@@ -1,6 +1,6 @@
 We are beginner and still don't have a team; however I suppose we are ( excluding the persons with whom I didn't talk or whom I didn't find ):    
   
-Andrea Bisbani, **bisbarello** on _codeforces_  
+Andrea Bisbano, **bisbarello** on _codeforces_, **abisbano** on _github_    
 Tommaso Costanzo, **costom** on _codeforces_, **t-costa** on _github_   
 Yagublu Aytan, **Ayteny_z** on _codeforces_, **Yaqublu** on _github_  
 Michele Agostini, **agomik** on _codeforces_, **Agomik** on _github_   
