@@ -1,4 +1,4 @@
-We are beginner and still don't have a team; however I suppose we are ( excluding the persons with whom I didn't talk or whom I didn't find ):    
+We are beginner and still don't have a team; however I suppose we are ( excluding the persons with whom I haven't been talking or whom I couldn't find ):    
   
 Andrea Bisbano, **bisbarello** on _codeforces_, **abisbano** on _github_    
 Tommaso Costanzo, **costom** on _codeforces_, **t-costa** on _github_   
