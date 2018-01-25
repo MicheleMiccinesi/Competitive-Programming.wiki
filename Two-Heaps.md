@@ -16,6 +16,8 @@ Can we do it in linear time? Yes, [linear time, same space](../blob/master/TwoHe
 Then I keep 2 boolean counters:  
 * `oneReps`: remembering to which heap the last number occurring once was assigned  
 * `oddReps`: used only for numbers repeating an odd number of time, but more than once: it is remembering the heap in which we began to put the last first occurrence of an oddly repeating number  
+
+
 **Behind the scenes**: the logic is to assign each occurrence of a number one time here, the next one there and so on. But we _can't just alternate in this way with both oddly and evenly repeating numbers_, because each time an oddly repeating number is starting in a group, at the end of the process it will have put 1 more element in such group. So divide even/odd. For performance, to avoid unworthy assignment of variables, I considered separately numbers repeating only once. So:      
 * We don't care where we begin to put a number which is repeating an even number of times, that's way the first occurrence of an evenly repeating number is always put in the same heap (say heap 1 in my code).  
 * the number appearing once are assigned following their own order, using `oneReps`; only the parity of their number is important to decide where to begin to put the other oddly occurring numbers  
