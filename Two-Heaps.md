@@ -20,7 +20,7 @@ Then I keep 2 boolean counters:
 
 **Behind the scenes**: the logic is to assign each occurrence of a number one time here, the next one there and so on. But we _can't just alternate in this way with both oddly and evenly repeating numbers_, because each time an oddly repeating number is starting in a group, at the end of the process it will have put 1 more element in such group. So divide even/odd. For performance, to avoid unworthy assignment of variables, I considered separately numbers repeating only once. So:      
 * We don't care where we begin to put a number which is repeating an even number of times, that's way the first occurrence of an evenly repeating number is always put in the same heap (say heap 1 in my code).  
-* the number appearing once are assigned following their own order, using `oneReps`; only the parity of their number is important to decide where to begin to put the other oddly occurring numbers  
+* numbers appearing once are assigned following their own order, using `oneReps`; only the parity of their number is important to decide where to begin to put the other oddly occurring numbers  
 * for numbers occurring an odd number of times (>1): the first one is assigned to the other heap with respect to the last heap in which a number repeating once will ever be assigned; this is done using `oddReps`...   
 
 
