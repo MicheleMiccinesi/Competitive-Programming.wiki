@@ -13,6 +13,6 @@ Federico Glaudo, **dario2994** on _codeforces_
  **delfad0r** on _codeforces_    
  **fram** on _codeforces_  
 all of them participated in past IOI and are coders from years... 
-So I conjecture our teams not merge ... soon :|  
+So I conjecture our teams won't merge ... soon 
  
 
