@@ -27,7 +27,7 @@ This problem shew me how careful I ought to be while reading the description of 
        --tcolorsbyFreq[ tcolorFreq[ *(ri++) ]-- ];
    (*x)->sol = tcolorsbyFreq[ (*x)->k ];
 ```
- 
+  The time cost of this last step is **O(q' * sqrt(n))**  
 
 
 P.S. At the beginning of my C++ training, I strived to always use iterators or range for; but it seems to me that the results are often confusing, apart from trivial scans and some particular cases as the one above.
