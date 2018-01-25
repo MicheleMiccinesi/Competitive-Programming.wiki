@@ -13,6 +13,8 @@ Can we do it in linear time? Yes, [linear time, same space](../blob/master/TwoHe
 * `n` (`unsigned short`): number of occurrences of such number  
 * `v` (`boolean`): used during the assignment to a heap to know if it is the first time that such number is assigned    
 * `l` (`boolean`): it tells us the last heap to which such number was assigned  
+
+
 Then I keep 2 boolean counters:  
 * `oneReps`: remembering to which heap the last number occurring once was assigned  
 * `oddReps`: used only for numbers repeating an odd number of time, but more than once: it is remembering the heap in which we began to put the last first occurrence of an oddly repeating number  
