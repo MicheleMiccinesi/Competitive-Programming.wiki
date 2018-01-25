@@ -6,5 +6,6 @@ So we need a leader in array and then another one in reverse order to correct th
 **Time cost:** O(n)  
 **Space cost:** O(n)  
   
-It's nice to repeat this with a 2D array of bricks!
-**P.S.** I finally found the name of the guy who stressed me that there was a linear solution: **Ivan Carosi** 👍 
+It's nice to repeat this with a 2D array of bricks!  
+
+**P.S.** I finally found the name of the guy who stressed me that there was a linear solution ( in the 1D case ): **Ivan Carosi** 👍 
