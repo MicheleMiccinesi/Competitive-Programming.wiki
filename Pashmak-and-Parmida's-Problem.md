@@ -7,3 +7,7 @@ Summing all these contributions, we are done.
 **Space cost:** O(n)  
 
 Update: I tried to [reverse the array](../blob/master/PashmakParmidaRev.cpp), so that you just add a sigle entry, but I lost something about 10/20 ms in performace so...
+***   
+### New Solution (with Segment Tree)  
+### [Code](../blob/master/PashmakParmidaSegTree.cpp)  
+This is the _fastest_ and _best coded_ by now; I would be curious to try even with a right Fenwick tree, to compare the two data structures...
