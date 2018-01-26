@@ -8,4 +8,4 @@ The graph is sparse, so this doesn't change the time cost analysis, and a binomi
 Integer-specific heaps would be better, instead.        
 **Time cost:** O(N^2 log N)  
 **Space cost:** O(N^2)   
-**Important** If entries are not positives, but we are ensured that there isn't any negative cycle, we can simply modify the code to work: just delete the update of visited tag `vv` from `1` to `2`... But in this case we can't guarantee the same time cost of the general case. [code](../blob/master/MinCostPathPatched.cpp)  
+**Important** If entries are not positives, but we are ensured that there isn't any negative cycle, we can simply modify the code to work: just delete the update of visited tag `vv` from `1` to `2`... But in this case we can't guarantee the same time cost of the general case, and the worst case could be worse than Bellman-Ford because of the priority_queue (and even worse because we duplicate elements...); I don't know what's the average time complexity... [code](../blob/master/MinCostPathPatched.cpp)  
