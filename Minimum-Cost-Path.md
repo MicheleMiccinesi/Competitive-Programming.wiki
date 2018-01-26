@@ -8,4 +8,4 @@ The graph is sparse, so this doesn't change the time cost analysis, and a binomi
 Integer-specific heaps would be better, instead.        
 **Time cost:** O(N^2 log N)  
 **Space cost:** O(N^2)   
-**Important** If entries are not positives, but we are ensured that there isn't any negative cycle, we can simply modify the code to work: just delete the update of visited tag `vv` from `1` to `2`... But in this case we can't guarantee such a good time cost in the general case.
+**Important** If entries are not positives, but we are ensured that there isn't any negative cycle, we can simply modify the code to work: just delete the update of visited tag `vv` from `1` to `2`... But in this case we can't guarantee the same time cost of the general case. [code](../blob/master/MinCostPathPatched.cpp)  
