@@ -6,4 +6,4 @@
 * Otherwise we consider all the three possible edit moves and take the best one.  
 
 **Time cost:** O(|s1||s2|)  
-**Space cost:** O(min(|s1|,|s2|))+O(1)  
+**Space cost:** O(min(|s1|,|s2|))+O(1) additional space   
