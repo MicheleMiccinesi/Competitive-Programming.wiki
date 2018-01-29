@@ -25,4 +25,4 @@ Sketch of libraries coming out from the training
 ### [Heap](Heap)  
 ### Balanced BSTs  
 ### Static RMQ in <O(n),O(1)>  
-### [Integer](Integer)  N.B. There is a bug in the trimming process :)  
+### [Integer](Integer)    
