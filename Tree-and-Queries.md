@@ -16,18 +16,19 @@ This problem shew me how careful I ought to be while reading the description of 
 * Apply Mo's algorithms to the extremes associated to the vertex of each query, after having rejected all the null queries  **O(q' log q' )**  
 * We will need a vector in the range from 1 to the maximum number of occurrences of any color; what we are going to keep during the scan of vertices from one subtree to another is this vector containing at position i the number of colors repeating at least i times. This is kept updated with the only nice piece of code:
 ```C++
-    for( auto x = order.begin(); x != lastQuery; x++ ){
-      while( rf < tree[(*x)->v].pref )
-       ++tcolorsbyFreq[ ++tcolorFreq[ *(rf++) ] ];
-      while( ri > tree[(*x)->v].prei )
-       ++tcolorsbyFreq[ ++tcolorFreq[ *(--ri) ] ];
-      while( rf > tree[(*x)->v].pref )
-       --tcolorsbyFreq[ tcolorFreq[ *(--rf) ]-- ];
-      while( ri < tree[(*x)->v].prei )
-       --tcolorsbyFreq[ tcolorFreq[ *(ri++) ]-- ];
-   (*x)->sol = tcolorsbyFreq[ (*x)->k ];
+for( auto x = order.begin(); x != lastQuery; x++ ){
+    while( rf < tree[(*x)->v].pref )
+        ++tcolorsbyFreq[ ++tcolorFreq[ *(rf++) ] ];
+    while( ri > tree[(*x)->v].prei )
+        ++tcolorsbyFreq[ ++tcolorFreq[ *(--ri) ] ];
+    while( rf > tree[(*x)->v].pref )
+        --tcolorsbyFreq[ tcolorFreq[ *(--rf) ]-- ];
+    while( ri < tree[(*x)->v].prei )
+        --tcolorsbyFreq[ tcolorFreq[ *(ri++) ]-- ];
+    (*x)->sol = tcolorsbyFreq[ (*x)->k ];
+}
 ```
-  The time cost of this last step is **O(q' * sqrt(n))**  
+  The time cost of this last step is **O((q'+n) * sqrt(n))**  
 
 
 P.S. At the beginning of my C++ training, I strived to always use iterators or range for; but it seems to me that the results are often confusing, apart from trivial scans and some particular cases as the one above.
