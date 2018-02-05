@@ -1,7 +1,7 @@
 ### [My code](../blob/master/TreeandQueries.cpp)  
 ### [Problem description and testing server](http://codeforces.com/contest/375/problem/D)
 ### Description of solution  
-This problem shew me how careful I ought to be while reading the description of the problem. Not much to say apart from the Mo's strategy: the rest was already known. The new thing for me (since I'm new to algorithms) was the construction of a tree from its undirected graph. Adding to that, I'll need more time to be able to write down quickly such a mix of algorithms without errors.  
+Not much to say apart from the Mo's strategy...    
 **Tim** 187ms     
 **Space cost:** O(n+q)  
 ***
@@ -28,7 +28,7 @@ for( auto x = order.begin(); x != lastQuery; x++ ){
     (*x)->sol = tcolorsbyFreq[ (*x)->k ];
 }
 ```
-  The time cost of this last step is **O((q'+n) * sqrt(n))**  
+  The time cost of this last step is **O((q'+n) * sqrt(n))** because I subdivided in `sqrt(n)` groups; this is not the optimal choice ( in theory, that is _worst case_ ); we have much freedom in choosing subdivisions, however the simplest minimal choices lead to `2*n*sqrt(q')`, which is better   
 
 
 P.S. At the beginning of my C++ training, I strived to always use iterators or range for; but it seems to me that the results are often confusing, apart from trivial scans and some particular cases as the one above.
