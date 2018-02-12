@@ -16,7 +16,7 @@ When I include a link to my solution code in the Wiki, it means that the code ha
 **Greedy:** [Bad Neighbors](../blob/master/more/BadNeighbors.cpp), [Little Girl and Maximum XOR](../blob/master/more/LittleGirlMaxXOR.cpp), [Homework](../blob/master/more/Homework.cpp), [Party Lemonade](../blob/master/more/PartyLemonade.cpp), [Alarm Clock](../blob/master/more/AlarmClock.cpp), [Boxes Packing](../blob/master/more/BoxesPacking.cpp), [Mice](../blob/master/more/Mice.cpp), [Jamie and Binary Sequence](../blob/master/more/JamieBinarySequence.cpp)    
 **Dynamic Programming:** [Python Indentation](../blob/master/more/PythonIndentation.cpp), [Flower Garden](../blob/master/more/FlowerGarden_n2.cpp), [Max Sum Increasing Subsequence](../blob/master/more/MaxSumIncreasingSubsequence.cpp)   
 **Elementary Mathematics:** [Vectors](../blob/master/more/Vectors.c), [Almost Difference](../blob/master/more/AlmostDifference.cpp), [Jamie and Interesting Graph](../blob/master/more/JamieInterestingGraph.cpp), [Fishes](../blob/master/more/Fishes.cpp), [Unusual Sequences](../blob/master/more/UnusualSequences.cpp)  
-**Weird Programming Languages:**   
+**Weird Programming Languages:** [Gnikool Ssalg](../blob/master/more/GnikoolSsalg.befunge)  
 
 # MyLib
 Sketch of libraries coming out from the training  
