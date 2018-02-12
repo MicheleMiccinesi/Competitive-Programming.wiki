@@ -1,2 +1,2 @@
 [My Code](../blob/master/other/HEAP.cpp)  
-I had never seen a heap, but I used to employ priority queues with pleasure, so I sat down and thought about this elementary but lovely data structure with linear time preprocessing ( if building from a vector ).
+I'll collect here all the heaps that I'll be implementing; by now there's only a binary heap implementation... which is nevertheless a nice structure, even if we can't generalize to general DAG orders...
