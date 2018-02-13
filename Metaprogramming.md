@@ -20,7 +20,6 @@ inline T sum(T t){
 	return t;
 }
 
-
 template <typename T>
 inline T sum(){
 	return 0;
@@ -121,6 +120,15 @@ std::enable_if_t<n==0, typename elem_type_holder<n, tuple<T, Ts...>>::type&> get
 	return t.val;
 }
 
+template <typename T>
+void print(std::ostream& out, const tuple<T>& t){
+	out << t.value << '\n';
+}
+template <typename T, typename ...Ts>
+void print(std::ostream& out, const tuple<T, Ts...>& t){
+	out << t.value << ' ';
+	print(out, static_cast<tuple<Ts...>>(t));
+}
 
 int main(){
 	typedef const char cc;
