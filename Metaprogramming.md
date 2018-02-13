@@ -1,4 +1,5 @@
 These are just technical exercises; I'm eagerly waiting for concepts to appear in C++20, SFINAE is brutal.  
+
 **Sum of Powers:**
 ```C++
 #include <iostream>
