@@ -28,4 +28,4 @@ Sketch of libraries coming out from the training
 ### [Integer](Integer)    
 
 ## Language Exercises  
-**C++ :: **  [Metaprogramming](Metaprogramming)  
+**C++ ::**  [Metaprogramming](Metaprogramming)  
