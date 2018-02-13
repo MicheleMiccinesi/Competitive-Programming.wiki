@@ -122,11 +122,11 @@ std::enable_if_t<n==0, typename elem_type_holder<n, tuple<T, Ts...>>::type&> get
 
 template <typename T>
 void print(std::ostream& out, const tuple<T>& t){
-	out << t.value << '\n';
+	out << t.val << '\n';
 }
 template <typename T, typename ...Ts>
 void print(std::ostream& out, const tuple<T, Ts...>& t){
-	out << t.value << ' ';
+	out << t.val << ' ';
 	print(out, static_cast<tuple<Ts...>>(t));
 }
 
