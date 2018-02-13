@@ -1,4 +1,46 @@
 These are just technical exercises; I'm eagerly waiting for concepts to appear in C++20, SFINAE is brutal.  
+**Sum of Powers:**
+```C++
+#include <iostream>
+#include <type_traits>
+
+template <int n>
+std::enable_if_t<n==0, int> power(int i){
+	return 1;
+}
+
+template <int n>
+std::enable_if_t<(n>0), int> power(int i){
+	return power<n-1>(i)*i;
+}
+
+template <typename T>
+inline T sum(T t){
+	return t;
+}
+
+
+template <typename T>
+inline T sum(){
+	return 0;
+}
+
+template <typename T, typename ...Ts>
+T sum(T t, Ts... ts){
+	return t+sum(ts...);
+}
+
+template <int n, typename ...Args>
+int f(Args... args){
+	return sum(power<n>(args)...);
+}
+
+int main(){
+	std::cout << f<4>(1, 2, 3) << std::endl;
+	return 0;
+}
+```
+
 
 **Checking couple-coprimality in a set of _n_ numbers:**  
 ```C++
