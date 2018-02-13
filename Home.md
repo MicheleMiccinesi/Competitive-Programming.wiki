@@ -26,3 +26,6 @@ Sketch of libraries coming out from the training
 ### [Binary Search Tree](Binary-Search-Tree)  
 ### Static RMQ in <O(n),O(1)>  
 ### [Integer](Integer)    
+
+## Language Exercises  
+**C++ :: **  [Metaprogramming](Metaprogramming)  
