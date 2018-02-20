@@ -27,5 +27,6 @@ Sketch of libraries coming out from the training
 ### Static RMQ in <O(n),O(1)>  
 ### [Integer](Integer)    
 
-## Language Exercises  
+## Technical Exercises  
 **C++ ::**  [Metaprogramming](Metaprogramming)  
+**Parallel Programming ::**  pthread,  
