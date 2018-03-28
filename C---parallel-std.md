@@ -1,0 +1,1 @@
+**Exercises:** [Pipeline](../blob/master/parallel/001.cpp)  
