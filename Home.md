@@ -29,4 +29,4 @@ Sketch of libraries coming out from the training
 
 ## Technical Exercises  
 **C++ ::**  [Metaprogramming](Metaprogramming)  
-**Parallel Programming ::**  POSIX, [C++ std](C++-parallel-std), [MPI](MPI), openMP, [TBB](TBB), [openCL](openCL) 
+**Parallel Programming ::**  POSIX, [C++ std](CPP-parallel-std), [MPI](MPI), openMP, [TBB](TBB), [openCL](openCL) 
