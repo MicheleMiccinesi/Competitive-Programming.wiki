@@ -1,5 +1,6 @@
 These are just technical exercises; I'm eagerly waiting for concepts to appear in C++20, sometime SFINAE is brutal.  
 
+**[Printing Integers](https://github.com/mihelem/explang/blob/master/C%2B%2B/NumberToDigits/blocks.cpp)**
 **Sum of Powers:**
 ```C++
 #include <iostream>
