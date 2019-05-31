@@ -29,4 +29,5 @@ Sketch of libraries coming out from the training
 
 ## Technical Exercises  
 **C++ ::**  [Metaprogramming](Metaprogramming)  
-**Concurrent Programming ::**  POSIX, [C++ std](CPP-parallel-std), [MPI](MPI), openMP, [TBB](TBB), [openCL](openCL) 
+**Concurrent Programming ::**  POSIX, [C++ std](CPP-parallel-std), [MPI](MPI), openMP, [TBB](TBB), [openCL](openCL)
+**Verification and Validation ::** [Infer](Infer)
