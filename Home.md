@@ -31,5 +31,5 @@ Sketch of libraries coming out from the training
 **C++ ::**  [Metaprogramming](Metaprogramming)  
 **Compilers ::**  [Flex+Bison](Flex-Bison)  
 **Concurrent Programming ::**  POSIX, [C++ std](CPP-parallel-std), [MPI](MPI), openMP, [TBB](TBB), [openCL](openCL)  
-**Mathematical Programming ::**  [Fun with Julia]()Fun-with-Julia)  
+**Mathematical Programming ::**  [Fun with Julia](Fun-with-Julia)  
 **Verification and Validation ::** [Infer](Infer)
